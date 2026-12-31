@@ -1,0 +1,542 @@
+{
+  "articles": [
+    {
+      "id": "A1",
+      "fixed": 1,
+      "t": "Is your business ready for AI? A practical way to find out",
+      "cat": "AI Strategy",
+      "sum": "Four things to settle before you spend anything.",
+      "img": "art-guide",
+      "body": "",
+      "by": "NAIR.AI",
+      "st": "published",
+      "on": true
+    },
+    {
+      "id": "A2",
+      "fixed": 2,
+      "t": "What AI agents can do for you after closing time",
+      "cat": "AI Agents",
+      "sum": "A look at one missed call, and what happens to it overnight.",
+      "img": "art-night",
+      "body": "",
+      "by": "NAIR.AI",
+      "st": "published",
+      "on": true
+    },
+    {
+      "id": "A3",
+      "fixed": 3,
+      "t": "AI governance: protecting your business in plain language",
+      "cat": "AI Governance",
+      "sum": "You do not need a hundred-page policy. You need four clear answers.",
+      "img": "ai-layers",
+      "body": "",
+      "by": "NAIR.AI",
+      "st": "published",
+      "on": true
+    },
+    {
+      "id": "A4",
+      "fixed": 4,
+      "t": "How to choose a first AI project",
+      "cat": "AI Strategy",
+      "sum": "Look for repeated work with a clear finish line.",
+      "img": "ai-branch",
+      "body": "",
+      "by": "NAIR.AI",
+      "st": "published",
+      "on": true
+    },
+    {
+      "id": "A5",
+      "fixed": 5,
+      "t": "Using AI at work: a practical checklist",
+      "cat": "Training",
+      "sum": "Three habits that prevent most problems.",
+      "img": "art-check",
+      "body": "",
+      "by": "NAIR.AI",
+      "st": "published",
+      "on": true
+    },
+    {
+      "id": "A6",
+      "fixed": 6,
+      "t": "Turn meeting notes into action items",
+      "cat": "Training",
+      "sum": "A twenty-minute exercise for your team, with fictional notes.",
+      "img": "art-workshop",
+      "body": "",
+      "by": "NAIR.AI",
+      "st": "published",
+      "on": true
+    }
+  ],
+  "answers": [
+    {
+      "id": "q0",
+      "q": "Is AI suitable for small businesses?",
+      "a": "Absolutely. Businesses of every size can benefit from AI. We help identify affordable opportunities that align with your immediate needs, available resources and long-term objectives.",
+      "on": true
+    },
+    {
+      "id": "q1",
+      "q": "What does NAIR.AI do?",
+      "a": "We provide AI consulting, customized AI solutions, intelligent automation, AI governance and workforce training to help businesses improve productivity, reduce costs and operate more efficiently.",
+      "on": true
+    },
+    {
+      "id": "q2",
+      "q": "Is NAIR.AI a U.S.-based company?",
+      "a": "Yes. NAIR.AI is a U.S.-based artificial intelligence technology company located in New York and open to working with organizations worldwide.",
+      "on": true
+    },
+    {
+      "id": "q3",
+      "q": "What industries do you serve?",
+      "a": "We offer customized AI solutions across all industries, including healthcare, financial services, insurance, construction, retail, real estate, manufacturing, logistics, oil and gas, and education.",
+      "on": true
+    },
+    {
+      "id": "q4",
+      "q": "Do we need technical knowledge to get started?",
+      "a": "No. We guide you through the process, explain your options in straightforward business language, and help your employees develop the skills to use AI confidently.",
+      "on": true
+    },
+    {
+      "id": "q5",
+      "q": "What business tasks can AI automate?",
+      "a": "Customer enquiries, appointment scheduling, document processing, invoice reconciliation, email follow-ups, reporting and forecasting, knowledge searches, and employee onboarding, among others.",
+      "on": true
+    },
+    {
+      "id": "q6",
+      "q": "What is an AI agent?",
+      "a": "A software assistant that can perform a series of tasks toward a defined objective. It can receive an enquiry, retrieve information, prepare a response, update a system and request employee approval when needed.",
+      "on": true
+    },
+    {
+      "id": "q7",
+      "q": "What is the difference between an AI chatbot and an AI agent?",
+      "a": "A chatbot mainly handles conversations and answers questions. An agent can also perform authorized actions, work with business applications and complete multistep workflows.",
+      "on": true
+    },
+    {
+      "id": "q8",
+      "q": "Can AI work with our existing software?",
+      "a": "Yes, depending on the available integration capabilities. We assess your applications, databases and business systems to see how AI can be added with minimal disruption.",
+      "on": true
+    },
+    {
+      "id": "q9",
+      "q": "Can you develop customized AI solutions for our business?",
+      "a": "Yes. We develop solutions tailored to your business processes, industry requirements, existing technology and operational objectives.",
+      "on": true
+    },
+    {
+      "id": "q10",
+      "q": "Will AI replace our employees?",
+      "a": "Our approach focuses on helping employees become more productive by reducing repetitive work, so they have more time for customers, decisions and higher-value responsibilities.",
+      "on": true
+    },
+    {
+      "id": "q11",
+      "q": "Can AI operate outside regular business hours?",
+      "a": "Yes. AI assistants and automated workflows can run around the clock, subject to system availability, monitoring and appropriate escalation procedures.",
+      "on": true
+    },
+    {
+      "id": "q12",
+      "q": "How much does it cost to implement AI?",
+      "a": "Pricing depends on complexity, integrations, usage, infrastructure and ongoing support. We work with you to find an approach that fits your needs and budget.",
+      "on": true
+    },
+    {
+      "id": "q13",
+      "q": "Do you offer a free AI consultation?",
+      "a": "Yes. The complimentary AI readiness assessment covers your business challenges, potential automation opportunities and suitable next steps.",
+      "on": true
+    },
+    {
+      "id": "q14",
+      "q": "How long does AI implementation take?",
+      "a": "A focused pilot may take a few weeks, while more complex implementations may require several months. We provide a proposed timeline after the initial assessment.",
+      "on": true
+    },
+    {
+      "id": "q15",
+      "q": "Can we start with a small project?",
+      "a": "Yes. We encourage a focused pilot that addresses one business challenge, so you can evaluate performance, costs and benefits before expanding.",
+      "on": true
+    },
+    {
+      "id": "q16",
+      "q": "How do you measure return on investment?",
+      "a": "We agree measures with you first, such as employee hours saved, reduced operating costs, faster response times or improved processing accuracy.",
+      "on": true
+    },
+    {
+      "id": "q17",
+      "q": "Are there any ongoing costs?",
+      "a": "There may be costs for cloud infrastructure, AI model usage, software subscriptions, maintenance and support. They are outlined in the project proposal.",
+      "on": true
+    },
+    {
+      "id": "q18",
+      "q": "How does NAIR.AI protect our business data?",
+      "a": "We design solutions with appropriate safeguards, including access controls, data protection measures, monitoring and human oversight, based on how sensitive your information is.",
+      "on": true
+    },
+    {
+      "id": "q19",
+      "q": "Will our business data be used to train public AI models?",
+      "a": "Data usage depends on the technology provider, deployment model, configuration and contract terms. We review these with you and recommend solutions that match your privacy requirements.",
+      "on": true
+    },
+    {
+      "id": "q20",
+      "q": "What is AI governance, and why is it important?",
+      "a": "It is the set of policies, responsibilities and safeguards that guide how an organization uses AI. It helps manage risk, protect information and improve accountability.",
+      "on": true
+    },
+    {
+      "id": "q21",
+      "q": "Can AI make mistakes?",
+      "a": "Yes. AI can generate inaccurate or incomplete information. We build in validation, approved sources, monitoring and human review to help minimize these risks.",
+      "on": true
+    },
+    {
+      "id": "q22",
+      "q": "Can you help us meet industry compliance requirements?",
+      "a": "We can help design solutions and governance processes aligned with applicable requirements. Specific obligations should be evaluated with your legal, security and compliance teams.",
+      "on": true
+    },
+    {
+      "id": "q23",
+      "q": "Can we control what information AI can access?",
+      "a": "Yes. Solutions can be configured with role-based permissions, approved data sources, access restrictions and approval workflows.",
+      "on": true
+    },
+    {
+      "id": "q24",
+      "q": "Do you provide AI training for employees?",
+      "a": "Yes. We offer customized AI training for business owners, executives, managers and employees across departments.",
+      "on": true
+    },
+    {
+      "id": "q25",
+      "q": "Can training be customized for our organization?",
+      "a": "Yes. Programs can include your branding, industry examples, internal policies, job responsibilities and approved AI tools.",
+      "on": true
+    },
+    {
+      "id": "q26",
+      "q": "Do you offer complimentary AI training?",
+      "a": "Complimentary AI awareness training is available as part of selected offerings. Contact us to discuss eligibility and availability.",
+      "on": true
+    },
+    {
+      "id": "q27",
+      "q": "Is your AI training available online?",
+      "a": "Yes. Online options can include video lessons, practical examples, interactive assessments and progress tracking.",
+      "on": true
+    },
+    {
+      "id": "q28",
+      "q": "Do you provide ongoing support after implementation?",
+      "a": "Yes. Depending on the agreed plan, support can include maintenance, performance monitoring, training and continuous improvement.",
+      "on": true
+    }
+  ],
+  "media": [
+    {
+      "id": "svc-strategy",
+      "src": "/assets/svc-strategy.webp",
+      "n": "Service: strategy",
+      "fixed": 1,
+      "kb": 0
+    },
+    { "id": "svc-custom", "src": "/assets/svc-custom.webp", "n": "Service: custom", "fixed": 1, "kb": 0 },
+    { "id": "svc-agents", "src": "/assets/svc-agents.webp", "n": "Service: agents", "fixed": 1, "kb": 0 },
+    {
+      "id": "svc-governance",
+      "src": "/assets/svc-governance.webp",
+      "n": "Service: governance",
+      "fixed": 1,
+      "kb": 0
+    },
+    {
+      "id": "svc-training",
+      "src": "/assets/svc-training.webp",
+      "n": "Service: training",
+      "fixed": 1,
+      "kb": 0
+    },
+    {
+      "id": "ind-healthcare",
+      "src": "/assets/ind-healthcare.webp",
+      "n": "Industry: healthcare",
+      "fixed": 1,
+      "kb": 0
+    },
+    { "id": "ind-finance", "src": "/assets/ind-finance.webp", "n": "Industry: finance", "fixed": 1, "kb": 0 },
+    {
+      "id": "ind-insurance",
+      "src": "/assets/ind-insurance.webp",
+      "n": "Industry: insurance",
+      "fixed": 1,
+      "kb": 0
+    },
+    {
+      "id": "ind-construction",
+      "src": "/assets/ind-construction.webp",
+      "n": "Industry: construction",
+      "fixed": 1,
+      "kb": 0
+    },
+    { "id": "ind-retail", "src": "/assets/ind-retail.webp", "n": "Industry: retail", "fixed": 1, "kb": 0 },
+    {
+      "id": "ind-real-estate",
+      "src": "/assets/ind-real-estate.webp",
+      "n": "Industry: real estate",
+      "fixed": 1,
+      "kb": 0
+    },
+    {
+      "id": "ind-manufacturing",
+      "src": "/assets/ind-manufacturing.webp",
+      "n": "Industry: manufacturing",
+      "fixed": 1,
+      "kb": 0
+    },
+    {
+      "id": "ind-logistics",
+      "src": "/assets/ind-logistics.webp",
+      "n": "Industry: logistics",
+      "fixed": 1,
+      "kb": 0
+    },
+    { "id": "ind-oil-gas", "src": "/assets/ind-oil-gas.webp", "n": "Industry: oil gas", "fixed": 1, "kb": 0 },
+    {
+      "id": "ind-education",
+      "src": "/assets/ind-education.webp",
+      "n": "Industry: education",
+      "fixed": 1,
+      "kb": 0
+    },
+    { "id": "why-exec", "src": "/assets/why-exec.webp", "n": "Why exec", "fixed": 1, "kb": 0 },
+    { "id": "book-midtown", "src": "/assets/book-midtown.webp", "n": "Book midtown", "fixed": 1, "kb": 0 },
+    { "id": "art-guide", "src": "/assets/art-guide.webp", "n": "Article: guide", "fixed": 1, "kb": 0 },
+    { "id": "art-check", "src": "/assets/art-check.webp", "n": "Article: check", "fixed": 1, "kb": 0 },
+    {
+      "id": "art-workshop",
+      "src": "/assets/art-workshop.webp",
+      "n": "Article: workshop",
+      "fixed": 1,
+      "kb": 0
+    },
+    { "id": "meeting", "src": "/assets/meeting.webp", "n": "Meeting", "fixed": 1, "kb": 0 },
+    { "id": "art-night", "src": "/assets/art-night.webp", "n": "Article: night", "fixed": 1, "kb": 0 },
+    {
+      "id": "ai-network",
+      "src": "/assets/ai-network.webp",
+      "n": "Illustration: network",
+      "fixed": 1,
+      "kb": 0
+    },
+    { "id": "ai-branch", "src": "/assets/ai-branch.webp", "n": "Illustration: branch", "fixed": 1, "kb": 0 },
+    { "id": "ai-layers", "src": "/assets/ai-layers.webp", "n": "Illustration: layers", "fixed": 1, "kb": 0 },
+    { "id": "ai-blocks", "src": "/assets/ai-blocks.webp", "n": "Illustration: blocks", "fixed": 1, "kb": 0 },
+    { "id": "ai-orb", "src": "/assets/ai-orb.webp", "n": "Illustration: orb", "fixed": 1, "kb": 0 },
+    {
+      "id": "hero-healthcare",
+      "src": "/assets/hero-healthcare.webp",
+      "n": "Hero healthcare",
+      "fixed": 1,
+      "kb": 0
+    },
+    { "id": "city-day", "src": "/assets/city-day.webp", "n": "City day", "fixed": 1, "kb": 0 },
+    { "id": "city-night", "src": "/assets/city-night.webp", "n": "City night", "fixed": 1, "kb": 0 },
+    { "id": "lvl-shop", "src": "/assets/lvl-shop.webp", "n": "Lvl shop", "fixed": 1, "kb": 0 },
+    { "id": "lvl-office", "src": "/assets/lvl-office.webp", "n": "Lvl office", "fixed": 1, "kb": 0 },
+    {
+      "id": "about-workshop",
+      "src": "/assets/about-workshop.webp",
+      "n": "About workshop",
+      "fixed": 1,
+      "kb": 0
+    },
+    { "id": "apt-night", "src": "/assets/apt-night.webp", "n": "Apt night", "fixed": 1, "kb": 0 },
+    {
+      "id": "hall-healthcare",
+      "src": "/assets/hall-healthcare.webp",
+      "n": "Hall healthcare",
+      "fixed": 1,
+      "kb": 0
+    },
+    { "id": "hall-finance", "src": "/assets/hall-finance.webp", "n": "Hall finance", "fixed": 1, "kb": 0 },
+    {
+      "id": "hall-insurance",
+      "src": "/assets/hall-insurance.webp",
+      "n": "Hall insurance",
+      "fixed": 1,
+      "kb": 0
+    },
+    {
+      "id": "hall-construction",
+      "src": "/assets/hall-construction.webp",
+      "n": "Hall construction",
+      "fixed": 1,
+      "kb": 0
+    },
+    { "id": "hall-retail", "src": "/assets/hall-retail.webp", "n": "Hall retail", "fixed": 1, "kb": 0 },
+    {
+      "id": "hall-real-estate",
+      "src": "/assets/hall-real-estate.webp",
+      "n": "Hall real estate",
+      "fixed": 1,
+      "kb": 0
+    },
+    {
+      "id": "hall-manufacturing",
+      "src": "/assets/hall-manufacturing.webp",
+      "n": "Hall manufacturing",
+      "fixed": 1,
+      "kb": 0
+    },
+    {
+      "id": "hall-logistics",
+      "src": "/assets/hall-logistics.webp",
+      "n": "Hall logistics",
+      "fixed": 1,
+      "kb": 0
+    },
+    { "id": "hall-oil-gas", "src": "/assets/hall-oil-gas.webp", "n": "Hall oil gas", "fixed": 1, "kb": 0 },
+    {
+      "id": "hall-education",
+      "src": "/assets/hall-education.webp",
+      "n": "Hall education",
+      "fixed": 1,
+      "kb": 0
+    }
+  ],
+  "emailTemplates": [
+    {
+      "id": "T-WELCOME",
+      "n": "Welcome",
+      "k": "subscribe",
+      "sub": "Welcome to the NAIR.AI Journal",
+      "h": "Thank you for joining us",
+      "body": "You will hear from us once a month, in plain language.\n\nHere is a short guide to choosing your first AI task.",
+      "bt": "Read the Journal",
+      "bl": "/journal",
+      "file": ""
+    },
+    {
+      "id": "T-JOURNAL",
+      "n": "Monthly Journal",
+      "k": "campaign",
+      "sub": "This month in plain language",
+      "h": "Three ideas you can use this week",
+      "body": "Short reads from the Journal, chosen by our team.",
+      "bt": "Open the Journal",
+      "bl": "/journal",
+      "file": ""
+    },
+    {
+      "id": "T-EVENT",
+      "n": "Event invitation",
+      "k": "campaign",
+      "sub": "You are invited: AI readiness workshop",
+      "h": "Bring one task. Leave with a plan.",
+      "body": "Join us online for one hour. Seats are limited so everyone can ask a question.",
+      "bt": "Reserve a seat",
+      "bl": "/events",
+      "file": ""
+    },
+    {
+      "id": "T-ENQUIRY",
+      "n": "Enquiry received",
+      "k": "contact",
+      "sub": "We have your message",
+      "h": "Thank you for writing to us",
+      "body": "A person from our team will read your message and reply.",
+      "bt": "Book a meeting",
+      "bl": "/book",
+      "file": ""
+    }
+  ],
+  "customPages": [
+    {
+      "id": "careers",
+      "t": "Careers",
+      "sum": "Work with a team that explains AI in plain words.",
+      "on": false,
+      "foot": true,
+      "kind": "Careers",
+      "blocks": [
+        { "h": "What we look for", "p": "People who listen first, explain simply and check their work." },
+        { "h": "Open roles", "p": "Add your open roles here before you publish this page." }
+      ]
+    }
+  ],
+  "optionalPages": [
+    { "p": "/pricing", "n": "Pricing", "d": "Three plans, waiting for approved prices.", "on": false },
+    { "p": "/stories", "n": "Client stories", "d": "Waiting for clients’ written permission.", "on": false }
+  ],
+  "settings": {
+    "feat": {
+      "wa": false,
+      "wan": "",
+      "bar": false,
+      "bart": "New: a free AI readiness assessment for small teams",
+      "barl": "/assessment",
+      "nair": true,
+      "bro": false,
+      "brof": "",
+      "bron": "",
+      "delay": "30",
+      "hand": true
+    },
+    "brand": { "name": "NAIR.AI", "logo": "", "line": "AI for All." },
+    "links": {
+      "email": "info@nair.ai",
+      "phone": "",
+      "address": "New York, United States",
+      "linkedin": "https://www.linkedin.com/in/nairai/",
+      "instagram": "https://www.instagram.com/naircorp",
+      "youtube": "https://www.youtube.com/@NAIRCORP",
+      "facebook": "",
+      "x": ""
+    },
+    "mail": {
+      "pre": "Gmail",
+      "host": "smtp.gmail.com",
+      "port": "587",
+      "sec": "STARTTLS",
+      "user": "",
+      "from": "info@nair.ai",
+      "name": "NAIR.AI",
+      "reply": "info@nair.ai",
+      "ok": false
+    },
+    "news": { "on": true },
+    "writer": {
+      "on": true,
+      "time": "07:00",
+      "topics": "AI automation, Responsible AI, AI training",
+      "tone": "Plain and friendly",
+      "last": "",
+      "i": 0
+    },
+    "priv": { "rec": true, "keep": "90", "popup": true },
+    "sec": { "two": true, "idle": "30", "fails": "5" },
+    "calc": { "t": 100, "a": 20, "b": 5, "c": 40, "w": 48 },
+    "hours": { "from": "9:00 AM", "to": "5:00 PM", "days": "Monday to Friday", "zone": "New York" },
+    "note": { "lead": true, "draft": true, "renew": true, "due": true },
+    "want": { "list": [] },
+    "novid": { "list": [] },
+    "goals": { "leads": 12, "rev": 20000 }
+  }
+}

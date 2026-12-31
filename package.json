@@ -1,0 +1,29 @@
+{
+  "name": "nair-ai-website",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=20.9"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build && node scripts/prepare-standalone.mjs",
+    "start": "node --env-file-if-exists=.env scripts/start.mjs",
+    "password-link": "node --env-file-if-exists=.env scripts/password-link.mjs",
+    "backup": "node --env-file-if-exists=.env scripts/backup.mjs",
+    "demo-data": "node --env-file-if-exists=.env scripts/demo-data.mjs",
+    "export-postgres": "node --env-file-if-exists=.env scripts/export-postgres.mjs",
+    "format": "prettier --write ."
+  },
+  "dependencies": {
+    "better-sqlite3": "^13.2.0",
+    "next": "^16.5.3",
+    "nodemailer": "^11.4.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "description": "NAIR.AI website and admin panel",
+  "devDependencies": {
+    "prettier": "^3.10.3"
+  }
+}

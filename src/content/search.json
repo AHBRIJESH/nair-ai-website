@@ -1,0 +1,1632 @@
+{
+  "/ai-disclaimer": {
+    "title": "AI Disclaimer | NAIR.AI",
+    "description": "AI can make mistakes. How NAIR.AI uses AI on this website, what its answers can and cannot do, and when to ask a person.",
+    "shareTitle": "AI Disclaimer",
+    "structuredData": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://nair.ai/" },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "AI Disclaimer",
+            "item": "https://nair.ai/ai-disclaimer"
+          }
+        ]
+      }
+    ]
+  },
+  "/ai-in-action": {
+    "title": "AI in Action: 14 Real Business Examples | NAIR.AI",
+    "description": "Interactive examples of AI at work. Move from challenge to solution to benefit and see what could change in your business.",
+    "shareTitle": "AI in Action: 14 Real Business Examples",
+    "structuredData": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://nair.ai/" },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "AI in action",
+            "item": "https://nair.ai/ai-in-action"
+          }
+        ]
+      }
+    ]
+  },
+  "/about": {
+    "title": "About NAIR.AI: New York AI Company Led by Sunil Nair",
+    "description": "Meet NAIR.AI, founded by Sunil Nair, with more than 25 years of IT experience. New York headquarters and engineering teams in the US and India.",
+    "shareTitle": "About NAIR.AI: New York AI Company Led by Sunil Nair",
+    "structuredData": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://nair.ai/" },
+          { "@type": "ListItem", "position": 2, "name": "About us", "item": "https://nair.ai/about" }
+        ]
+      }
+    ]
+  },
+  "/accessibility": {
+    "title": "Accessibility Statement | NAIR.AI",
+    "description": "How NAIR.AI makes its website usable for everyone, the standards we follow and how to tell us when something does not work for you.",
+    "shareTitle": "Accessibility Statement",
+    "structuredData": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://nair.ai/" },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Accessibility",
+            "item": "https://nair.ai/accessibility"
+          }
+        ]
+      }
+    ]
+  },
+  "/assessment": {
+    "title": "Free AI Readiness Assessment for Your Business | NAIR.AI",
+    "description": "Answer six short questions and see whether your business is ready for AI, with a first recommendation at the end.",
+    "shareTitle": "Free AI Readiness Assessment for Your Business",
+    "structuredData": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://nair.ai/" },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "AI readiness assessment",
+            "item": "https://nair.ai/assessment"
+          }
+        ]
+      }
+    ]
+  },
+  "/book": {
+    "title": "Book a Free AI Assessment, 30 Minutes | NAIR.AI",
+    "description": "Choose a day and time for a free AI readiness assessment. Thirty minutes, one task and a first plan that is yours to keep.",
+    "shareTitle": "Book a Free AI Assessment, 30 Minutes",
+    "structuredData": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://nair.ai/" },
+          { "@type": "ListItem", "position": 2, "name": "Book a meeting", "item": "https://nair.ai/book" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Do you offer a free AI consultation?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The complimentary AI readiness assessment covers your business challenges, potential automation opportunities and suitable next steps."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do we need technical knowledge to get started?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. We guide you through the process, explain your options in straightforward business language, and help your employees develop the skills to use AI confidently."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can we start with a small project?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. We encourage a focused pilot that addresses one business challenge, so you can evaluate performance, costs and benefits before expanding."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How much does it cost to implement AI?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Pricing depends on complexity, integrations, usage, infrastructure and ongoing support. We work with you to find an approach that fits your needs and budget."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/meeting-confirmed": {
+    "title": "Meeting confirmed | NAIR.AI",
+    "description": "Practical, affordable and responsible AI solutions for businesses of every size.",
+    "shareTitle": "Meeting confirmed",
+    "private": true
+  },
+  "/calculator": {
+    "title": "AI Savings Calculator: Estimate Hours and Cost | NAIR.AI",
+    "description": "Estimate the hours and money your team could recover with AI. Move five sliders and see the yearly value of one task.",
+    "shareTitle": "AI Savings Calculator: Estimate Hours and Cost",
+    "structuredData": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://nair.ai/" },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Savings calculator",
+            "item": "https://nair.ai/calculator"
+          }
+        ]
+      }
+    ]
+  },
+  "/campaign": {
+    "title": "Campaign landing page | NAIR.AI",
+    "description": "Give your front desk its mornings back. See how AI prepares reminders and checks forms while your staff approve every message.",
+    "shareTitle": "Campaign landing page",
+    "private": true
+  },
+  "/contact": {
+    "title": "Contact NAIR.AI: Talk to an AI Expert in New York",
+    "description": "Write to NAIR.AI about one task you would like to improve. A person reads every message and replies with a clear next step.",
+    "shareTitle": "Contact NAIR.AI: Talk to an AI Expert in New York",
+    "structuredData": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://nair.ai/" },
+          { "@type": "ListItem", "position": 2, "name": "Contact us", "item": "https://nair.ai/contact" }
+        ]
+      }
+    ]
+  },
+  "/cookies": {
+    "title": "Cookie Policy | NAIR.AI",
+    "description": "Which cookies the NAIR.AI website uses, what each one is for, and how to change your choice at any time.",
+    "shareTitle": "Cookie Policy",
+    "structuredData": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://nair.ai/" },
+          { "@type": "ListItem", "position": 2, "name": "Cookie Policy", "item": "https://nair.ai/cookies" }
+        ]
+      }
+    ]
+  },
+  "/help-me-decide": {
+    "title": "Help Me Decide: Find the Right AI Service | NAIR.AI",
+    "description": "Not sure which AI service fits? Four questions lead you to one matching service and a sensible first step.",
+    "shareTitle": "Help Me Decide: Find the Right AI Service",
+    "structuredData": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://nair.ai/" },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Help me decide",
+            "item": "https://nair.ai/help-me-decide"
+          }
+        ]
+      }
+    ]
+  },
+  "/events": {
+    "title": "AI Events and Workshops | NAIR.AI",
+    "description": "Live online sessions about AI at work. Bring one task, ask questions and leave with a plan you can explain to your team.",
+    "shareTitle": "AI Events and Workshops",
+    "structuredData": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://nair.ai/" },
+          { "@type": "ListItem", "position": 2, "name": "Events", "item": "https://nair.ai/events" }
+        ]
+      }
+    ]
+  },
+  "/faq": {
+    "title": "AI for Business FAQ: Cost, Safety and Timing | NAIR.AI",
+    "description": "Clear answers to common questions about AI cost, timelines, data protection, training and getting started with a small project.",
+    "shareTitle": "AI for Business FAQ: Cost, Safety and Timing",
+    "structuredData": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://nair.ai/" },
+          { "@type": "ListItem", "position": 2, "name": "FAQ", "item": "https://nair.ai/faq" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is AI suitable for small businesses?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Absolutely. Businesses of every size can benefit from AI. We help identify affordable opportunities that align with your immediate needs, available resources and long-term objectives."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What does NAIR.AI do?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We provide AI consulting, customized AI solutions, intelligent automation, AI governance and workforce training to help businesses improve productivity, reduce costs and operate more efficiently."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is NAIR.AI a U.S.-based company?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. NAIR.AI is a U.S.-based artificial intelligence technology company located in New York and open to working with organizations worldwide."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What industries do you serve?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We offer customized AI solutions across all industries, including healthcare, financial services, insurance, construction, retail, real estate, manufacturing, logistics, oil and gas, and education."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do we need technical knowledge to get started?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. We guide you through the process, explain your options in straightforward business language, and help your employees develop the skills to use AI confidently."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What business tasks can AI automate?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Customer enquiries, appointment scheduling, document processing, invoice reconciliation, email follow-ups, reporting and forecasting, knowledge searches, and employee onboarding, among others."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is an AI agent?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A software assistant that can perform a series of tasks toward a defined objective. It can receive an enquiry, retrieve information, prepare a response, update a system and request employee approval when needed."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the difference between an AI chatbot and an AI agent?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A chatbot mainly handles conversations and answers questions. An agent can also perform authorized actions, work with business applications and complete multistep workflows."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can AI work with our existing software?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, depending on the available integration capabilities. We assess your applications, databases and business systems to see how AI can be added with minimal disruption."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can you develop customized AI solutions for our business?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. We develop solutions tailored to your business processes, industry requirements, existing technology and operational objectives."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Will AI replace our employees?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Our approach focuses on helping employees become more productive by reducing repetitive work, so they have more time for customers, decisions and higher-value responsibilities."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can AI operate outside regular business hours?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. AI assistants and automated workflows can run around the clock, subject to system availability, monitoring and appropriate escalation procedures."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How much does it cost to implement AI?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Pricing depends on complexity, integrations, usage, infrastructure and ongoing support. We work with you to find an approach that fits your needs and budget."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you offer a free AI consultation?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The complimentary AI readiness assessment covers your business challenges, potential automation opportunities and suitable next steps."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How long does AI implementation take?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A focused pilot may take a few weeks, while more complex implementations may require several months. We provide a proposed timeline after the initial assessment."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can we start with a small project?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. We encourage a focused pilot that addresses one business challenge, so you can evaluate performance, costs and benefits before expanding."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do you measure return on investment?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We agree measures with you first, such as employee hours saved, reduced operating costs, faster response times or improved processing accuracy."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are there any ongoing costs?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "There may be costs for cloud infrastructure, AI model usage, software subscriptions, maintenance and support. They are outlined in the project proposal."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does NAIR.AI protect our business data?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We design solutions with appropriate safeguards, including access controls, data protection measures, monitoring and human oversight, based on how sensitive your information is."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Will our business data be used to train public AI models?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Data usage depends on the technology provider, deployment model, configuration and contract terms. We review these with you and recommend solutions that match your privacy requirements."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is AI governance, and why is it important?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It is the set of policies, responsibilities and safeguards that guide how an organization uses AI. It helps manage risk, protect information and improve accountability."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can AI make mistakes?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. AI can generate inaccurate or incomplete information. We build in validation, approved sources, monitoring and human review to help minimize these risks."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can you help us meet industry compliance requirements?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We can help design solutions and governance processes aligned with applicable requirements. Specific obligations should be evaluated with your legal, security and compliance teams."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can we control what information AI can access?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Solutions can be configured with role-based permissions, approved data sources, access restrictions and approval workflows."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you provide AI training for employees?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. We offer customized AI training for business owners, executives, managers and employees across departments."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can training be customized for our organization?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Programs can include your branding, industry examples, internal policies, job responsibilities and approved AI tools."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you offer complimentary AI training?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Complimentary AI awareness training is available as part of selected offerings. Contact us to discuss eligibility and availability."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is your AI training available online?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Online options can include video lessons, practical examples, interactive assessments and progress tracking."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you provide ongoing support after implementation?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Depending on the agreed plan, support can include maintenance, performance monitoring, training and continuous improvement."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/industries": {
+    "title": "AI Solutions for 10 Industries | NAIR.AI",
+    "description": "See how AI helps ten industries, from healthcare and finance to logistics and education, with clear examples of everyday work.",
+    "shareTitle": "AI Solutions for 10 Industries",
+    "structuredData": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://nair.ai/" },
+          { "@type": "ListItem", "position": 2, "name": "Industries", "item": "https://nair.ai/industries" }
+        ]
+      }
+    ]
+  },
+  "/industries/construction": {
+    "title": "AI for Construction: Estimation and quotation management | NAIR.AI",
+    "description": "AI for construction teams. Time-consuming estimation, quotation preparation, project documentation and site monitoring. See how AI can help, with a person",
+    "shareTitle": "AI for Construction: Estimation and quotation management",
+    "structuredData": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://nair.ai/" },
+          { "@type": "ListItem", "position": 2, "name": "Industries", "item": "https://nair.ai/industries" },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Construction",
+            "item": "https://nair.ai/industries/construction"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can AI replace our estimator?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. It prepares the first count, so the estimator has more time for judgment."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do we need new cameras?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not always. Many sites can begin with photos already being taken."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/industries/education": {
+    "title": "AI for Education: Learning and workforce development | NAIR.AI",
+    "description": "AI for education teams. Repetitive administrative tasks, inconsistent training and limited personalized learning. See how AI can help, with a person",
+    "shareTitle": "AI for Education: Learning and workforce development",
+    "structuredData": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://nair.ai/" },
+          { "@type": "ListItem", "position": 2, "name": "Industries", "item": "https://nair.ai/industries" },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Education",
+            "item": "https://nair.ai/industries/education"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does AI grade students?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It can suggest a mark and a reason. The instructor decides."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How is learner data protected?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We collect only what the lesson needs, and agree access rules with you first."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/industries/finance": {
+    "title": "AI for Finance: Invoice processing and reconciliation | NAIR.AI",
+    "description": "AI for finance teams. Time-consuming financial document reviews, invoice discrepancies and manual reconciliation. See how AI can help, with a person",
+    "shareTitle": "AI for Finance: Invoice processing and reconciliation",
+    "structuredData": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://nair.ai/" },
+          { "@type": "ListItem", "position": 2, "name": "Industries", "item": "https://nair.ai/industries" },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Finance",
+            "item": "https://nair.ai/industries/finance"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Will AI approve payments?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. It prepares and flags. An authorized person approves."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can it work with our accounting system?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Often, yes. We check the connections available before we quote."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/industries/healthcare": {
+    "title": "AI for Healthcare: Patient intake and prior authorization | NAIR.AI",
+    "description": "AI for healthcare teams. Administrative workload, prior authorization delays and incomplete documentation. See how AI can help, with a person approving the",
+    "shareTitle": "AI for Healthcare: Patient intake and prior authorization",
+    "structuredData": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://nair.ai/" },
+          { "@type": "ListItem", "position": 2, "name": "Industries", "item": "https://nair.ai/industries" },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Healthcare",
+            "item": "https://nair.ai/industries/healthcare"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does AI make clinical decisions?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The uses shown here are administrative. Clinical judgment stays with your clinicians."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What about patient privacy?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We agree what AI may see before anything is built, and your privacy team reviews it."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/industries/insurance": {
+    "title": "AI for Insurance: Claims processing | NAIR.AI",
+    "description": "AI for insurance teams. Manual claims processing, incomplete submissions and lengthy document reviews. See how AI can help, with a person approving the",
+    "shareTitle": "AI for Insurance: Claims processing",
+    "structuredData": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://nair.ai/" },
+          { "@type": "ListItem", "position": 2, "name": "Industries", "item": "https://nair.ai/industries" },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Insurance",
+            "item": "https://nair.ai/industries/insurance"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does AI decide claims?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. An adjuster makes every decision, with the reasons recorded."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can it read handwriting and photos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Often. Anything it is unsure about goes to a person."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/industries/logistics": {
+    "title": "AI for Logistics: Shipment management | NAIR.AI",
+    "description": "AI for logistics teams. Manual shipment tracking, inefficient scheduling and delivery delays. See how AI can help, with a person approving the result.",
+    "shareTitle": "AI for Logistics: Shipment management",
+    "structuredData": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://nair.ai/" },
+          { "@type": "ListItem", "position": 2, "name": "Industries", "item": "https://nair.ai/industries" },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Logistics",
+            "item": "https://nair.ai/industries/logistics"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can it use our tracking data?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Usually, through your existing system. We check the connection first."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Who changes the route?",
+            "acceptedAnswer": { "@type": "Answer", "text": "The dispatcher. AI suggests and explains why." }
+          }
+        ]
+      }
+    ]
+  },
+  "/industries/manufacturing": {
+    "title": "AI for Manufacturing: Quality inspection | NAIR.AI",
+    "description": "AI for manufacturing teams. Equipment downtime, inconsistent quality inspections and production inefficiencies. See how AI can help, with a person approving",
+    "shareTitle": "AI for Manufacturing: Quality inspection",
+    "structuredData": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://nair.ai/" },
+          { "@type": "ListItem", "position": 2, "name": "Industries", "item": "https://nair.ai/industries" },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Manufacturing",
+            "item": "https://nair.ai/industries/manufacturing"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Do our machines need to be new?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Many projects begin with a camera, or with data you already collect."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens when AI is unsure?",
+            "acceptedAnswer": { "@type": "Answer", "text": "The part is set aside and an inspector decides." }
+          }
+        ]
+      }
+    ]
+  },
+  "/industries/oil-gas": {
+    "title": "AI for Oil & Gas: Predictive maintenance and safety | NAIR.AI",
+    "description": "AI for oil & gas teams. Equipment reliability, workplace safety and complex operational reporting. See how AI can help, with a person approving the result.",
+    "shareTitle": "AI for Oil & Gas: Predictive maintenance and safety",
+    "structuredData": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://nair.ai/" },
+          { "@type": "ListItem", "position": 2, "name": "Industries", "item": "https://nair.ai/industries" },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Oil & Gas",
+            "item": "https://nair.ai/industries/oil-gas"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can AI shut equipment down?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not in the way we recommend starting. It suggests an inspection, and an engineer decides."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if a site has poor connectivity?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Some checks can run on site and share results later. We plan for that early."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/industries/real-estate": {
+    "title": "AI for Real Estate: Lead management | NAIR.AI",
+    "description": "AI for real estate teams. Delayed lead responses, repetitive property enquiries and extensive paperwork. See how AI can help, with a person approving the",
+    "shareTitle": "AI for Real Estate: Lead management",
+    "structuredData": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://nair.ai/" },
+          { "@type": "ListItem", "position": 2, "name": "Industries", "item": "https://nair.ai/industries" },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Real Estate",
+            "item": "https://nair.ai/industries/real-estate"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Will buyers know they are talking to AI?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. We recommend saying so clearly, with an easy way to reach an agent."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How is fair housing handled?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Replies use approved wording, and your team reviews the rules before launch."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/industries/retail": {
+    "title": "AI for Retail: Demand forecasting and inventory | NAIR.AI",
+    "description": "AI for retail teams. Inventory imbalances, unpredictable demand and delayed customer responses. See how AI can help, with a person approving the result.",
+    "shareTitle": "AI for Retail: Demand forecasting and inventory",
+    "structuredData": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://nair.ai/" },
+          { "@type": "ListItem", "position": 2, "name": "Industries", "item": "https://nair.ai/industries" },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Retail",
+            "item": "https://nair.ai/industries/retail"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How much sales history do we need?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It depends on the product. We look at your data first and tell you what is realistic."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Will it order stock on its own?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Only if you ask for that. Most teams begin with suggestions a buyer confirms."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/journal": {
+    "title": "NAIR.AI Journal: Practical AI Advice for Business Teams",
+    "description": "Practical AI articles you can read in minutes. Strategy, agents, governance and training, explained without jargon.",
+    "shareTitle": "NAIR.AI Journal: Practical AI Advice for Business Teams",
+    "structuredData": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://nair.ai/" },
+          { "@type": "ListItem", "position": 2, "name": "Journal", "item": "https://nair.ai/journal" }
+        ]
+      }
+    ]
+  },
+  "/journal/article-1": {
+    "title": "Is your business ready for AI? A practical way to find out | NAIR.AI",
+    "description": "Four things to settle before you spend anything. A short, practical read from the NAIR.AI Journal, written in plain language for business teams.",
+    "shareTitle": "Is your business ready for AI? A practical way to find out",
+    "structuredData": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://nair.ai/" },
+          { "@type": "ListItem", "position": 2, "name": "Journal", "item": "https://nair.ai/journal" },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Is your business ready for AI? A practical way to find out",
+            "item": "https://nair.ai/journal/article-1"
+          }
+        ]
+      },
+      {
+        "@type": "Article",
+        "headline": "Is your business ready for AI? A practical way to find out",
+        "description": "Four things to settle before you spend anything.",
+        "url": "https://nair.ai/journal/article-1",
+        "image": "https://nair.ai/assets/art-guide.webp",
+        "author": { "@type": "Organization", "name": "NAIR.AI" },
+        "publisher": {
+          "@type": "Organization",
+          "name": "NAIR.AI",
+          "logo": { "@type": "ImageObject", "url": "https://nair.ai/assets/icon.svg" }
+        },
+        "mainEntityOfPage": "https://nair.ai/journal/article-1"
+      }
+    ]
+  },
+  "/journal/article-2": {
+    "title": "What AI agents can do for you after closing time | NAIR.AI",
+    "description": "A look at one missed call, and what happens to it overnight. A short, practical read from the NAIR.AI Journal, written in plain language for business teams.",
+    "shareTitle": "What AI agents can do for you after closing time",
+    "structuredData": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://nair.ai/" },
+          { "@type": "ListItem", "position": 2, "name": "Journal", "item": "https://nair.ai/journal" },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "What AI agents can do for you after closing time",
+            "item": "https://nair.ai/journal/article-2"
+          }
+        ]
+      },
+      {
+        "@type": "Article",
+        "headline": "What AI agents can do for you after closing time",
+        "description": "A look at one missed call, and what happens to it overnight.",
+        "url": "https://nair.ai/journal/article-2",
+        "image": "https://nair.ai/assets/art-night.webp",
+        "author": { "@type": "Organization", "name": "NAIR.AI" },
+        "publisher": {
+          "@type": "Organization",
+          "name": "NAIR.AI",
+          "logo": { "@type": "ImageObject", "url": "https://nair.ai/assets/icon.svg" }
+        },
+        "mainEntityOfPage": "https://nair.ai/journal/article-2"
+      }
+    ]
+  },
+  "/journal/article-3": {
+    "title": "AI governance: protecting your business in plain language | NAIR.AI",
+    "description": "You do not need a hundred-page policy. You need four clear answers. A short, practical read from the NAIR.AI Journal, written in plain language for business",
+    "shareTitle": "AI governance: protecting your business in plain language",
+    "structuredData": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://nair.ai/" },
+          { "@type": "ListItem", "position": 2, "name": "Journal", "item": "https://nair.ai/journal" },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "AI governance: protecting your business in plain language",
+            "item": "https://nair.ai/journal/article-3"
+          }
+        ]
+      },
+      {
+        "@type": "Article",
+        "headline": "AI governance: protecting your business in plain language",
+        "description": "You do not need a hundred-page policy. You need four clear answers.",
+        "url": "https://nair.ai/journal/article-3",
+        "image": "https://nair.ai/assets/ai-layers.webp",
+        "author": { "@type": "Organization", "name": "NAIR.AI" },
+        "publisher": {
+          "@type": "Organization",
+          "name": "NAIR.AI",
+          "logo": { "@type": "ImageObject", "url": "https://nair.ai/assets/icon.svg" }
+        },
+        "mainEntityOfPage": "https://nair.ai/journal/article-3"
+      }
+    ]
+  },
+  "/journal/article-4": {
+    "title": "How to choose a first AI project | NAIR.AI",
+    "description": "Look for repeated work with a clear finish line. A short, practical read from the NAIR.AI Journal, written in plain language for business teams.",
+    "shareTitle": "How to choose a first AI project",
+    "structuredData": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://nair.ai/" },
+          { "@type": "ListItem", "position": 2, "name": "Journal", "item": "https://nair.ai/journal" },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "How to choose a first AI project",
+            "item": "https://nair.ai/journal/article-4"
+          }
+        ]
+      },
+      {
+        "@type": "Article",
+        "headline": "How to choose a first AI project",
+        "description": "Look for repeated work with a clear finish line.",
+        "url": "https://nair.ai/journal/article-4",
+        "image": "https://nair.ai/assets/ai-branch.webp",
+        "author": { "@type": "Organization", "name": "NAIR.AI" },
+        "publisher": {
+          "@type": "Organization",
+          "name": "NAIR.AI",
+          "logo": { "@type": "ImageObject", "url": "https://nair.ai/assets/icon.svg" }
+        },
+        "mainEntityOfPage": "https://nair.ai/journal/article-4"
+      }
+    ]
+  },
+  "/journal/article-5": {
+    "title": "Using AI at work: a practical checklist | NAIR.AI",
+    "description": "Three habits that prevent most problems. A short, practical read from the NAIR.AI Journal, written in plain language for business teams.",
+    "shareTitle": "Using AI at work: a practical checklist",
+    "structuredData": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://nair.ai/" },
+          { "@type": "ListItem", "position": 2, "name": "Journal", "item": "https://nair.ai/journal" },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Using AI at work: a practical checklist",
+            "item": "https://nair.ai/journal/article-5"
+          }
+        ]
+      },
+      {
+        "@type": "Article",
+        "headline": "Using AI at work: a practical checklist",
+        "description": "Three habits that prevent most problems.",
+        "url": "https://nair.ai/journal/article-5",
+        "image": "https://nair.ai/assets/art-check.webp",
+        "author": { "@type": "Organization", "name": "NAIR.AI" },
+        "publisher": {
+          "@type": "Organization",
+          "name": "NAIR.AI",
+          "logo": { "@type": "ImageObject", "url": "https://nair.ai/assets/icon.svg" }
+        },
+        "mainEntityOfPage": "https://nair.ai/journal/article-5"
+      }
+    ]
+  },
+  "/journal/article-6": {
+    "title": "Turn meeting notes into action items | NAIR.AI",
+    "description": "A twenty-minute exercise for your team, with fictional notes. A short, practical read from the NAIR.AI Journal, written in plain language for business teams.",
+    "shareTitle": "Turn meeting notes into action items",
+    "structuredData": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://nair.ai/" },
+          { "@type": "ListItem", "position": 2, "name": "Journal", "item": "https://nair.ai/journal" },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Turn meeting notes into action items",
+            "item": "https://nair.ai/journal/article-6"
+          }
+        ]
+      },
+      {
+        "@type": "Article",
+        "headline": "Turn meeting notes into action items",
+        "description": "A twenty-minute exercise for your team, with fictional notes.",
+        "url": "https://nair.ai/journal/article-6",
+        "image": "https://nair.ai/assets/art-workshop.webp",
+        "author": { "@type": "Organization", "name": "NAIR.AI" },
+        "publisher": {
+          "@type": "Organization",
+          "name": "NAIR.AI",
+          "logo": { "@type": "ImageObject", "url": "https://nair.ai/assets/icon.svg" }
+        },
+        "mainEntityOfPage": "https://nair.ai/journal/article-6"
+      }
+    ]
+  },
+  "/": {
+    "title": "AI Solutions for Businesses of Every Size | NAIR.AI",
+    "description": "NAIR.AI is a U.S. AI company in New York. AI consulting, custom AI, agents, governance and training that save time and cut costs. Book a free assessment.",
+    "shareTitle": "AI Solutions for Businesses of Every Size | NAIR.AI",
+    "structuredData": [
+      {
+        "@type": "ProfessionalService",
+        "@id": "https://nair.ai/#organization",
+        "name": "NAIR.AI",
+        "url": "https://nair.ai/",
+        "logo": "https://nair.ai/assets/icon.svg",
+        "image": "https://nair.ai/assets/share.jpg",
+        "email": "info@nair.ai",
+        "description": "NAIR.AI is a U.S. AI company in New York. AI consulting, custom AI, agents, governance and training that save time and cut costs. Book a free assessment.",
+        "slogan": "AI for All",
+        "founder": { "@type": "Person", "name": "Sunil Nair", "jobTitle": "Founder & CEO" },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "New York",
+          "addressRegion": "NY",
+          "addressCountry": "US"
+        },
+        "areaServed": "US"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://nair.ai/#website",
+        "url": "https://nair.ai/",
+        "name": "NAIR.AI",
+        "publisher": { "@id": "https://nair.ai/#organization" },
+        "inLanguage": "en-US"
+      }
+    ]
+  },
+  "/maintenance": {
+    "title": "503, planned maintenance | NAIR.AI",
+    "description": "Practical, affordable and responsible AI solutions for businesses of every size.",
+    "shareTitle": "503, planned maintenance",
+    "private": true
+  },
+  "/no-access": {
+    "title": "403, no access | NAIR.AI",
+    "description": "Practical, affordable and responsible AI solutions for businesses of every size.",
+    "shareTitle": "403, no access",
+    "private": true
+  },
+  "/not-found": {
+    "title": "404, page not found | NAIR.AI",
+    "description": "Practical, affordable and responsible AI solutions for businesses of every size.",
+    "shareTitle": "404, page not found",
+    "private": true
+  },
+  "/offline": {
+    "title": "Offline | NAIR.AI",
+    "description": "Practical, affordable and responsible AI solutions for businesses of every size.",
+    "shareTitle": "Offline",
+    "private": true
+  },
+  "/pricing": {
+    "title": "Pricing (unpublished) | NAIR.AI",
+    "description": "Practical, affordable and responsible AI solutions for businesses of every size.",
+    "shareTitle": "Pricing (unpublished)",
+    "private": true
+  },
+  "/privacy": {
+    "title": "Privacy Policy | NAIR.AI",
+    "description": "How NAIR.AI collects, uses and protects your information, how long we keep it, and how to ask for a copy or have it deleted.",
+    "shareTitle": "Privacy Policy",
+    "structuredData": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://nair.ai/" },
+          { "@type": "ListItem", "position": 2, "name": "Privacy Policy", "item": "https://nair.ai/privacy" }
+        ]
+      }
+    ]
+  },
+  "/server-error": {
+    "title": "500, something broke | NAIR.AI",
+    "description": "Practical, affordable and responsible AI solutions for businesses of every size.",
+    "shareTitle": "500, something broke",
+    "private": true
+  },
+  "/services/agents": {
+    "title": "AI Agents & Workflow Automation Services | NAIR.AI",
+    "description": "AI Agents & Automation by NAIR.AI. Let intelligent AI agents handle repetitive tasks, coordinate workflows and support your business around the clock while",
+    "shareTitle": "AI Agents & Workflow Automation Services",
+    "structuredData": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://nair.ai/" },
+          { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://nair.ai/services" },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "AI Agents & Automation",
+            "item": "https://nair.ai/services/agents"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "name": "AI Agents & Automation",
+        "description": "AI Agents & Automation by NAIR.AI. Let intelligent AI agents handle repetitive tasks, coordinate workflows and support your business around the clock while",
+        "url": "https://nair.ai/services/agents",
+        "areaServed": "US",
+        "provider": {
+          "@type": "Organization",
+          "@id": "https://nair.ai/#organization",
+          "name": "NAIR.AI",
+          "url": "https://nair.ai/"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What business tasks can AI automate?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Customer enquiries, appointment scheduling, document processing, invoice reconciliation, email follow-ups, reporting and forecasting, knowledge searches, and employee onboarding, among others."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is an AI agent?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A software assistant that can perform a series of tasks toward a defined objective. It can receive an enquiry, retrieve information, prepare a response, update a system and request employee approval when needed."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the difference between an AI chatbot and an AI agent?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A chatbot mainly handles conversations and answers questions. An agent can also perform authorized actions, work with business applications and complete multistep workflows."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can AI operate outside regular business hours?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. AI assistants and automated workflows can run around the clock, subject to system availability, monitoring and appropriate escalation procedures."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/services/consulting": {
+    "title": "AI Consulting & Strategy Services in New York | NAIR.AI",
+    "description": "AI Consulting & Strategy by NAIR.AI. Turn your business challenges into a practical AI strategy aligned with your goals, budget and operational priorities.",
+    "shareTitle": "AI Consulting & Strategy Services in New York",
+    "structuredData": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://nair.ai/" },
+          { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://nair.ai/services" },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "AI Consulting & Strategy",
+            "item": "https://nair.ai/services/consulting"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "name": "AI Consulting & Strategy",
+        "description": "AI Consulting & Strategy by NAIR.AI. Turn your business challenges into a practical AI strategy aligned with your goals, budget and operational priorities.",
+        "url": "https://nair.ai/services/consulting",
+        "areaServed": "US",
+        "provider": {
+          "@type": "Organization",
+          "@id": "https://nair.ai/#organization",
+          "name": "NAIR.AI",
+          "url": "https://nair.ai/"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is AI suitable for small businesses?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Absolutely. Businesses of every size can benefit from AI. We help identify affordable opportunities that align with your immediate needs, available resources and long-term objectives."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How much does it cost to implement AI?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Pricing depends on complexity, integrations, usage, infrastructure and ongoing support. We work with you to find an approach that fits your needs and budget."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you offer a free AI consultation?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The complimentary AI readiness assessment covers your business challenges, potential automation opportunities and suitable next steps."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can we start with a small project?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. We encourage a focused pilot that addresses one business challenge, so you can evaluate performance, costs and benefits before expanding."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/services/custom-ai": {
+    "title": "Custom AI Development for Your Business | NAIR.AI",
+    "description": "Custom AI Solutions by NAIR.AI. Transform your business information, processes and ideas into intelligent applications designed around your unique",
+    "shareTitle": "Custom AI Development for Your Business",
+    "structuredData": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://nair.ai/" },
+          { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://nair.ai/services" },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Custom AI Solutions",
+            "item": "https://nair.ai/services/custom-ai"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "name": "Custom AI Solutions",
+        "description": "Custom AI Solutions by NAIR.AI. Transform your business information, processes and ideas into intelligent applications designed around your unique",
+        "url": "https://nair.ai/services/custom-ai",
+        "areaServed": "US",
+        "provider": {
+          "@type": "Organization",
+          "@id": "https://nair.ai/#organization",
+          "name": "NAIR.AI",
+          "url": "https://nair.ai/"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can AI work with our existing software?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, depending on the available integration capabilities. We assess your applications, databases and business systems to see how AI can be added with minimal disruption."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can you develop customized AI solutions for our business?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. We develop solutions tailored to your business processes, industry requirements, existing technology and operational objectives."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How much does it cost to implement AI?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Pricing depends on complexity, integrations, usage, infrastructure and ongoing support. We work with you to find an approach that fits your needs and budget."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does NAIR.AI protect our business data?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We design solutions with appropriate safeguards, including access controls, data protection measures, monitoring and human oversight, based on how sensitive your information is."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/services/governance": {
+    "title": "AI Governance & Security Services | NAIR.AI",
+    "description": "AI Governance & Security by NAIR.AI. Adopt artificial intelligence with clear policies, appropriate safeguards and human accountability to protect your",
+    "shareTitle": "AI Governance & Security Services",
+    "structuredData": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://nair.ai/" },
+          { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://nair.ai/services" },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "AI Governance & Security",
+            "item": "https://nair.ai/services/governance"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "name": "AI Governance & Security",
+        "description": "AI Governance & Security by NAIR.AI. Adopt artificial intelligence with clear policies, appropriate safeguards and human accountability to protect your",
+        "url": "https://nair.ai/services/governance",
+        "areaServed": "US",
+        "provider": {
+          "@type": "Organization",
+          "@id": "https://nair.ai/#organization",
+          "name": "NAIR.AI",
+          "url": "https://nair.ai/"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How does NAIR.AI protect our business data?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We design solutions with appropriate safeguards, including access controls, data protection measures, monitoring and human oversight, based on how sensitive your information is."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Will our business data be used to train public AI models?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Data usage depends on the technology provider, deployment model, configuration and contract terms. We review these with you and recommend solutions that match your privacy requirements."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is AI governance, and why is it important?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It is the set of policies, responsibilities and safeguards that guide how an organization uses AI. It helps manage risk, protect information and improve accountability."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can we control what information AI can access?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Solutions can be configured with role-based permissions, approved data sources, access restrictions and approval workflows."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/services/training": {
+    "title": "AI Training for Employees and Leaders | NAIR.AI",
+    "description": "AI Training & Adoption by NAIR.AI. Equip your leadership and employees with the knowledge, practical skills and confidence to use artificial intelligence",
+    "shareTitle": "AI Training for Employees and Leaders",
+    "structuredData": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://nair.ai/" },
+          { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://nair.ai/services" },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "AI Training & Adoption",
+            "item": "https://nair.ai/services/training"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "name": "AI Training & Adoption",
+        "description": "AI Training & Adoption by NAIR.AI. Equip your leadership and employees with the knowledge, practical skills and confidence to use artificial intelligence",
+        "url": "https://nair.ai/services/training",
+        "areaServed": "US",
+        "provider": {
+          "@type": "Organization",
+          "@id": "https://nair.ai/#organization",
+          "name": "NAIR.AI",
+          "url": "https://nair.ai/"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Do you provide AI training for employees?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. We offer customized AI training for business owners, executives, managers and employees across departments."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can training be customized for our organization?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Programs can include your branding, industry examples, internal policies, job responsibilities and approved AI tools."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you offer complimentary AI training?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Complimentary AI awareness training is available as part of selected offerings. Contact us to discuss eligibility and availability."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is your AI training available online?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Online options can include video lessons, practical examples, interactive assessments and progress tracking."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/services": {
+    "title": "AI Services: Consulting, Custom AI, Agents, Training | NAIR.AI",
+    "description": "Five AI services for businesses of every size: consulting, custom solutions, agents, governance and training, explained in plain language.",
+    "shareTitle": "AI Services: Consulting, Custom AI, Agents, Training",
+    "structuredData": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://nair.ai/" },
+          { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://nair.ai/services" }
+        ]
+      }
+    ]
+  },
+  "/session-expired": {
+    "title": "401, session expired | NAIR.AI",
+    "description": "Practical, affordable and responsible AI solutions for businesses of every size.",
+    "shareTitle": "401, session expired",
+    "private": true
+  },
+  "/solutions": {
+    "title": "AI Solutions by Level: Essential to Enterprise | NAIR.AI",
+    "description": "Three levels of AI for every business. Essential to start, Professional to move faster and Enterprise to work at scale.",
+    "shareTitle": "AI Solutions by Level: Essential to Enterprise",
+    "structuredData": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://nair.ai/" },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "AI solutions by level",
+            "item": "https://nair.ai/solutions"
+          }
+        ]
+      }
+    ]
+  },
+  "/stories": {
+    "title": "Client stories (unpublished) | NAIR.AI",
+    "description": "Practical, affordable and responsible AI solutions for businesses of every size.",
+    "shareTitle": "Client stories (unpublished)",
+    "private": true
+  },
+  "/terms": {
+    "title": "Terms & Conditions | NAIR.AI",
+    "description": "The terms for using the NAIR.AI website and services, written in plain language: what you can expect from us and what we ask of you.",
+    "shareTitle": "Terms & Conditions",
+    "structuredData": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://nair.ai/" },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Terms & Conditions",
+            "item": "https://nair.ai/terms"
+          }
+        ]
+      }
+    ]
+  },
+  "/thank-you": {
+    "title": "Thank you, enquiry received | NAIR.AI",
+    "description": "Practical, affordable and responsible AI solutions for businesses of every size.",
+    "shareTitle": "Thank you, enquiry received",
+    "private": true
+  },
+  "/too-many": {
+    "title": "429, too many requests | NAIR.AI",
+    "description": "Practical, affordable and responsible AI solutions for businesses of every size.",
+    "shareTitle": "429, too many requests",
+    "private": true
+  }
+}

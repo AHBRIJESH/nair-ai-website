@@ -1,0 +1,15 @@
+# For a server without Docker: /etc/systemd/system/nair-ai.service
+[Unit]
+Description=NAIR.AI website
+After=network.target
+
+[Service]
+User=nair
+WorkingDirectory=/srv/nair-ai
+Environment=NODE_ENV=production PORT=3000 HOSTNAME=127.0.0.1
+ExecStart=/usr/bin/npm start
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

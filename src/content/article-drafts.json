@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Five emails AI can draft for you this week",
+    "category": "AI Automation",
+    "summary": "Start with replies you already know by heart.",
+    "body": "Most teams write the same five emails every day. That makes them a safe first job for AI.\n\n## Start with what repeats\n\n- Order updates\n- Appointment reminders\n- Quote follow-ups\n- Missing document requests\n- Thank-you notes\n\n## Keep one rule\n\nA person reads every message before it leaves. The draft saves the typing, and the person keeps the judgment.\n\n## Measure one thing\n\nCount the minutes spent on email this week. Count them again after two weeks. If the number did not move, change the task, not the tool."
+  },
+  {
+    "title": "What to ask before you share a file with AI",
+    "category": "Responsible AI",
+    "summary": "Four questions that take less than a minute.",
+    "body": "A shared file cannot be taken back. These four questions help before you press upload.\n\n## Is it ours to share?\n\nClient files often come with promises. Check the agreement first.\n\n## Does it name a person?\n\nNames, account numbers and health details should be masked.\n\n## Is this tool approved?\n\nUse the tools on your company list. If there is no list, that is the first job.\n\n## Who checks the answer?\n\nWrite one name next to the task. That person decides what happens next."
+  },
+  {
+    "title": "How a small team can prepare for its first AI agent",
+    "category": "AI Agents",
+    "summary": "Write the steps down before you automate them.",
+    "body": "An AI agent follows the steps you give it. If the steps live only in someone’s head, the agent will guess.\n\n## Write the steps\n\nAsk the person who does the work to explain it out loud. Write down each decision.\n\n## Mark the approvals\n\nChoose the steps that always need a person: payments, promises and complaints.\n\n## Begin with one channel\n\nOne inbox or one form is enough. Add the next one when the first runs quietly for a month."
+  },
+  {
+    "title": "Why your AI needs better documents, not a bigger model",
+    "category": "AI Strategy",
+    "summary": "Old files give old answers.",
+    "body": "When an assistant gives a wrong answer, the document is often the reason.\n\n## Look for three problems\n\n- Two versions of the same policy\n- Pages with no date\n- Rules that nobody follows any more\n\n## Fix ten documents first\n\nPick the ten files your team opens most. Date them, name an owner and remove the old copies.\n\n## Then ask again\n\nThe same question will usually return a clearer answer, and it will show the right source."
+  },
+  {
+    "title": "Training your team on AI in twenty minutes a week",
+    "category": "AI Training",
+    "summary": "Short lessons on real work beat a full-day workshop.",
+    "body": "People learn AI by using it on their own tasks.\n\n## Week one: ask clearly\n\nTake one real request and rewrite it with the goal, the facts and the format.\n\n## Week two: check the answer\n\nLook at names, dates and numbers. Find the source for each.\n\n## Week three: protect details\n\nPractice removing private information before a request.\n\n## Week four: share one win\n\nEach person shows one task that became quicker. The best ideas come from the people who do the work."
+  }
+]
